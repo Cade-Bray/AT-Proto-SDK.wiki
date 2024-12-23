@@ -1,7 +1,8 @@
-payload for com.atproto.repo.applyWrites
-├── "repo": String "did:plc:example"
-├── "validate": bool true
-└── "writes":
+
+ payload for com.atproto.repo.applyWrites
+ ├── "repo": String "did:plc:example"
+ ├── "validate": bool true
+ └── "writes":
     └── (int) # of write in sequence 0, 1, 2, ..., {n number of writes}
         ├── "$type": String "com.atproto.repo.applyWrites#create"
         ├── "collection": String "app.bsky.feed.post"
